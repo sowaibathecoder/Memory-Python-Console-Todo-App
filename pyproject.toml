@@ -1,0 +1,9 @@
+[project]
+name = "memory-python-console-todo-app"
+version = "0.1.0"
+description = "Phase I – In-Memory Python Console Todo App (Hackathon II)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "typer>=0.9.0",
+]
