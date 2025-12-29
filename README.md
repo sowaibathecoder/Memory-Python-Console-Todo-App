@@ -13,7 +13,7 @@ A simple interactive command-line application that manages a list of todo tasks 
 
 ## Requirements
 
-- Python 3.1+
+- Python 3.12+
 - Typer library
 
 ## Installation
